@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/board.svg" width="840" alt="Hikmat Nasrullazade: departures board. Global Volunteers, Openly, AgroTrip China" />
+<img src="assets/departures.svg" width="840" alt="Hikmat Nasrullazade: departures board. Global Volunteers, Openly, AgroTrip China" />
 
 **Pick a country or a farm. I'll code the way there.**
 
